@@ -60,9 +60,9 @@ The following verification results demonstrate the implemented networking and se
 
 | Device | Role | Configuration |
 |---|---|---|
-| CORP-R1 | Routing, NAT/PAT and ACLs | [View Configuration](configurations/CORP-R1.txt) |
-| CORP-SW1 | Switching and Layer 2 Security | [View Configuration](configurations/CORP-SW1.txt) |
-| ISP-R1 | Simulated ISP Connectivity | [View Configuration](configurations/ISP-R1.txt) |
+| CORP-R1 | Routing, NAT/PAT and ACLs | [View Configuration](CORP-R1.txt) |
+| CORP-SW1 | Switching and Layer 2 Security | [View Configuration](CORP-SW1.txt) |
+| ISP-R1 | Simulated ISP Connectivity | [View Configuration](ISP-R1.txt) |
 
 Configuration files have been sanitized to remove credentials.
 
