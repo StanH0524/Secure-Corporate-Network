@@ -38,6 +38,26 @@ The departmental ACLs are stateless; replies from HR or Finance to IT are also b
 ## Validation
 The lab was reported working after final testing. Supporting evidence can be collected using `show vlan brief`, `show interfaces trunk`, `show ip route`, `show ip nat translations`, `show access-lists`, `show port-security`, `show ip dhcp snooping binding`, and SSH connection tests. Add actual screenshots and the sanitized Packet Tracer file to this repository before presenting it as a fully documented portfolio.
 
+
+## Network Verification
+
+The following verification results demonstrate
+the implemented networking and security features.
+
+| Technology | Verification Evidence |
+|---|---|
+| Routing | [View](verification/Routing-Table.png) |
+| NAT/PAT | [View](verification/NAT-Translations.png) |
+| ACLs | [View](verification/ACL-Verification.png) |
+| SSH | [View](verification/SSH-Verification.png) |
+| VLANs | [View](verification/VLAN-Configuration.png) |
+| Trunking | [View](verification/Trunk-Verification.png) |
+| Port Security | [View](verification/Port-Security.png) |
+| DHCP Snooping | [View](verification/DHCP-Snooping.png) |
+
+[View all verification screenshots](verification/)
+
+
 ## Documentation
 - [IP addressing plan](IP-Addressing.md)
 - [Troubleshooting notes](Troubleshooting.md)
