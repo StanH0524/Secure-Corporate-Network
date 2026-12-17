@@ -5,6 +5,12 @@
 ## Project overview
 A simulated small corporate network with 11 devices, five VLANs and three departments (IT, HR and Finance). The project integrates switching, routing, centralized services, edge connectivity and network security. It is a personal lab, not a production deployment.
 
+## Network Topology
+
+![Secure Corporate Network Topology](Network-Topology.png)
+
+The topology consists of 11 devices, five VLANs, three corporate departments, centralized DHCP/DNS services, and simulated internet connectivity through an ISP router.
+
 ## Topology
 Two Cisco 2911 routers, one Cisco 2960 switch, six employee PCs, one internal DHCP/DNS server and one external HTTP server. CORP-R1 provides router-on-a-stick routing and PAT; ISP-R1 represents an external network.
 
