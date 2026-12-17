@@ -1,2 +1,40 @@
-# Secure-Corporate-Network
-Enterprise network simulation featuring VLAN segmentation, inter-VLAN routing, centralized DHCP, DNS, NAT/PAT, ACLs, Layer 2 security and secure remote management.
+# Secure Corporate Network Infrastructure
+
+**Author:** Stanley Homes | **Platform:** Cisco Packet Tracer | **Completed:** December 2026
+
+## Project overview
+A simulated small corporate network with 11 devices, five VLANs and three departments (IT, HR and Finance). The project integrates switching, routing, centralized services, edge connectivity and network security. It is a personal lab, not a production deployment.
+
+## Topology
+Two Cisco 2911 routers, one Cisco 2960 switch, six employee PCs, one internal DHCP/DNS server and one external HTTP server. CORP-R1 provides router-on-a-stick routing and PAT; ISP-R1 represents an external network.
+
+## Technologies implemented
+- VLAN segmentation and IEEE 802.1Q trunking
+- Inter-VLAN routing, static default routing and IPv4 addressing
+- Centralized DHCP, DHCP relay and DNS
+- NAT overload (PAT) for employee subnets
+- Extended departmental ACLs and standard VTY ACLs
+- Sticky MAC port security, DHCP snooping and unused-port hardening
+- Management SVI and SSHv2 remote access
+
+## Security policy
+| Source | Destination | Policy |
+|---|---|---|
+| HR | IT / Finance | Deny |
+| Finance | IT / HR | Deny |
+| Employees | DHCP / DNS and external web server | Allow |
+| IT | Router and switch SSH | Allow |
+| HR / Finance | Router and switch SSH | Deny |
+| Untrusted ports | DHCP server responses | Drop |
+
+The departmental ACLs are stateless; replies from HR or Finance to IT are also blocked by the current rules. VTY restrictions protect management sessions, not all traffic to the management VLAN. NAT is limited to employee VLANs.
+
+## Validation
+The lab was reported working after final testing. Supporting evidence can be collected using `show vlan brief`, `show interfaces trunk`, `show ip route`, `show ip nat translations`, `show access-lists`, `show port-security`, `show ip dhcp snooping binding`, and SSH connection tests. Add actual screenshots and the sanitized Packet Tracer file to this repository before presenting it as a fully documented portfolio.
+
+## Documentation
+- [IP addressing plan](IP-Addressing.md)
+- [Troubleshooting notes](Troubleshooting.md)
+
+## Design limitations and future improvements
+The corporate router and switch are single points of failure. The simulated ISP does not represent a real internet connection. Future improvements include redundant gateways, dynamic routing, stateful firewall policies and tighter management-plane segmentation.
