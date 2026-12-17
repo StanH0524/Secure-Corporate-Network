@@ -1,0 +1,26 @@
+! Proposed corrected lab configuration excerpt; verify on device before publishing.
+hostname ISP-R1
+ip cef
+!
+interface GigabitEthernet0/0
+ ip address 209.165.200.2 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/1
+ ip address 203.0.113.1 255.255.255.0
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/2
+ no ip address
+ shutdown
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+line vty 0 4
+ login
+!
+end
